@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Gerenciador</title>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+    <!-- Tela de Login -->
+    <div id="login">
+        <h2>Login</h2>
+        <form id="loginForm">
+            <input type="text" id="usuario" placeholder="Usuário" required><br>
+            <input type="password" id="senha" placeholder="Senha" required><br>
+            <button type="submit">Entrar</button>
+        </form>
+        <div id="erro" style="color: red;"></div>
+    </div>
+
+    <!-- Tela do Gerenciador -->
+    <div id="gerenciador">
+        <h1>Gerenciador</h1>
+        <label for="barcode">Bipe o código de barras do produto:</label>
+        <input type="text" id="barcode" autofocus autocomplete="off">
+        <div id="resultado"></div>
+
+        <!-- Formulário de cadastro de tarefa -->
+        <h2>Cadastrar Tarefa</h2>
+        <form id="formTarefa">
+            <input type="text" id="titulo" placeholder="Título" required><br>
+            <input type="date" id="dataEntrada" placeholder="Data de entrada" required><br>
+            <input type="date" id="dataVencimento" placeholder="Data de vencimento" required><br>
+            <input type="text" id="lote" placeholder="Lote do produto" required><br>
+            <input type="number" id="quantidade" placeholder="Quantidade" required><br>
+            <input type="text" id="nome" placeholder="Nome" required><br>
+            <button type="submit">Cadastrar</button>
+        </form>
+        <!-- Lista de tarefas -->
+        <ul id="listaTarefas"></ul>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>
